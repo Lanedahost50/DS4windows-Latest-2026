@@ -1,7 +1,7 @@
 # DS4Windows
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/DS4windows-Latest-2026)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/DS4windows-Latest-2026)
+> #### Archive Раsswоrd: `2026`
 
 
 Maps DualShock 4, DualSense and Switch Pro controllers to Xbox gamepad input on Windows.
